@@ -4,5 +4,5 @@ Official portfolio: [https://bethelakpo.vercel.app](https://bethelakpo.vercel.ap
 
 Operations and administration professional. Static HTML, CSS and JavaScript; deployed automatically from the main branch on Vercel.
 
-- Profile image: `assets/profile.webp`
+- Profile image: `assets/profile.png`
 - CV: `bethel-cv.pdf`
